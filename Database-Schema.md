@@ -1,5 +1,3 @@
 ## Database Schema Design
 
-![airbnb-dbdiagram]
-
-[airbnb-dbdiagram]: airbnb_dbdiagram.png
+![](https://postimg.cc/kRtrvc6Q)
