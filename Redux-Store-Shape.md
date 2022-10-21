@@ -1,3 +1,4 @@
+```
 store = {
     session:{
         user:{
@@ -60,7 +61,7 @@ store = {
                 id,
                 spotId,
                 userId,
-                reivew,
+                review,
                 createdAt,
                 stars,
                 updatedAt,
@@ -76,3 +77,4 @@ store = {
         }
     }
 }
+```
